@@ -8,7 +8,8 @@ This Plugin will help you as developer to run mutation tests easy and fast in yo
 An example of a mutation test report is referenced in the README.md.
 
 
-### What is mutation testing?                          _from [pitest.org](https://pitest.org/)_
+### What is mutation testing?
+########## _from [pitest.org](https://pitest.org/)_
 Mutation testing uses Faults (or mutations). These mutations are automatically seeded into your code, then your tests are run. If your tests fail then the mutation is killed, if your tests pass then the mutation lived.
 The quality of your tests can be gauged from the percentage of mutations killed.
 To put it another way - [PIT](https://pitest.org) runs your unit tests against automatically modified versions of your application code. When the application code changes, it should produce different results and cause the unit tests to fail. If a unit test does not fail in this situation, it may indicate an issue with the test suite.
