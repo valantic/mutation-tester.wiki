@@ -3,7 +3,9 @@ You can edit the mutation configuration options in your IntelliJ run configurati
 ![create-configuration](https://github.com/valantic/mutation-tester/blob/main/samples/screenshots/create-configuration.png)
 
 
-## List of the configurations
+***
+
+
 ### targetClasses
 
 The classes to be mutated. This is expressed as a comma separated list of globs.
@@ -35,9 +37,7 @@ Code Source directories
 
 ### mutators
 
-List of mutations as group or comma separated list of.
-
-<a href="https://pitest.org/quickstart/mutators">mutators</a>
+List of mutations as group or comma separated list of. See <a href="https://pitest.org/quickstart/mutators">pitest.org/quickstart/mutators</a> for more informations
 
 
 ### timeoutConst
